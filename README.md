@@ -1,16 +1,77 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**charmingpark/charmingpark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 누군가의 처음을 위해, 다시 시작했습니다.
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=1400&color=C36983&center=true&vCenter=true&width=460&height=54&lines=Digital+Educator;Back+to+Coding;Learning+to+Code+Again;Making+Technology+Less+Scary" alt="Digital Educator · Back to Coding · Learning to Code Again · Making Technology Less Scary" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### 🌱 About Me
+
+한때 CSS를 무척 사랑했습니다.  
+풀스택을 공부하면서도 꿈은 웹 퍼블리셔였어요.
+
+애니메이션 구현이나, 망가진 CSS 파일 고치는 게 주특기였고  
+연어가 그려진 책을 안고 다니며 즐거웠습니다.
+
+```css
+/* 참고로 저는 프러포즈도 코드구현으로 받았습니다 */
+.hello {
+  color: mistyrose;
+}
+```
+
+하지만 AI도 없던 시절 저는 코딩을 공부하기가 쉽지 않았습니다.  
+로그인 쌩구현에 마이그레이션까지 공부해 놓고는 그렇게 코딩을 한때는 통째로 포기했어요.  
+컴퓨터를 2년간 켜지 않았습니다.
+
+예전 코드를 보면 사실 부끄러웠습니다. 마무리를 항상 못해서요.  
+그래서 이걸 다 버리고 새로 시작할까, 코딩이란 걸 그냥 아예 하지 말까조차, 그 후 몇 개월을 고민했습니다.
+
+사람들이 바이브코딩으로 찍어내는 것들을 보며 ‘불편’해지기 전까지.  
+보안이 뚫린 가짜 로그인 페이지가 버젓이 고가에 팔리고,  
+2026년에 남이 `var`로 짠 `for`문을 바이브코딩 강의라며 가르치는 걸 봤을 때 
+— ‘방금 내가 뭘 본 거지’ 싶었습니다.
+
+근데요, 그분들은 그러면서도 결국 결과물을 끝까지 만들어 내시더라고요.
+
+그렇게 오기가 생겼습니다.  
+나 이렇게 죽을 수는 없지.
+
+---
+
+### ☕ 수업에서 해 보고 싶은 말
+
+번아웃이 와서 컴퓨터를 만지지도 못하고 있을 때 토마토 장사하다가 재능을 발견했습니다.
+
+나, 사람 좋아하네.
+
+그리고 사람들은 제가 컴퓨터를 포기한 그때도, 
+'당신이 제 웹사이트를 아임웹이라도 써서 만들어 주었으면 좋겠어요.'라고 하시더군요.  
+그냥 두고 볼 수가 없어서 정말 무거웠던 몸을 아주 조금씩 움직이기 시작했습니다.
+
+2027년 기준, 저는 어르신들께 디지털 기기와 AI 사용법을 가르치는 3년 차 강사입니다.  
+꽤 많은 수강생들이 핸드폰을 사용하시면서 번아웃을 느끼시기도 합니다.  
+그래서 처음엔 제가 겪었던 것처럼 핸드폰 자체를 만지기 꺼려하시기도 하죠.  
+그럴 때마다 '처음엔 저도 어려워했습니다. 당연한 겁니다.'라고, 웃으며 지난 과거를 말합니다.  
+결국 해내시는 모습을 보며, 그분들을 위한 가상 앱을 기획하게 되더군요.
+
+곧 수업에서 제가 만든 앱을 함께 열고, 이렇게 말씀드리고 싶어요.
+
+> 여기선 뭘 눌러도 괜찮아요.  
+> 처음부터 몇 번이든 다시 해 볼 수 있어요.
+
+그래서 다시 코딩을 배웁니다.  
+수강생들이 자기 속도로 마음껏 연습할 수 있는 가상 앱을 내가 다시 일어나서 직접 만드는 거, 생각보다 흥미진진하지 않겠어요?
+
+---
+
+<div align="center">
+
+기술을 배우는 속도는 저마다 달라도
+기술을 누릴 기회는 누구에게나 평등해야 한다고 믿습니다.
+
+"배움에 늦은 때는 없어요."
+요즘은 저 자신에게도 자주 해 주는 말입니다.
+
+</div>
